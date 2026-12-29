@@ -43,6 +43,6 @@ The objective of this project is to demonstrate practical skills in Power BI, da
 
 Created as a Power BI Data Analytics project.
 
----
+Harshal Shiralkar
 
 **If you find this project useful, don't forget to give it a star!** ⭐
